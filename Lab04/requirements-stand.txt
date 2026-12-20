@@ -1,0 +1,15 @@
+-r requirements.txt
+Flask==3.1.2
+Flask-SQLAlchemy==3.1.1
+Flask-JWT-Extended==4.7.1
+PyJWT==2.11.0
+Werkzeug==3.1.4
+python-dotenv==1.2.1
+reportlab==4.4.5
+openpyxl==3.1.5
+python-docx==1.2.0
+Pillow==12.1.1
+pyotp==2.9.0
+qrcode==8.2
+stripe==14.0.1
+requests==2.33.1
